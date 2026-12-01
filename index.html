@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tu Remera | Tu Manifiesto - Lo que sos, puesto. Tu historia no se explica, se lleva. Tienda online de remeras personalizadas y estampadas.">
+    <meta name="keywords" content="Tu Manifiesto, remeras personalizadas, remeras estampadas, tienda de remeras, diseño de remeras, e-commerce">
+    <meta name="author" content="Matías Alejandro Gramajo">
+    <link rel="stylesheet" href="styles.css">
+    <title>Tu Remera | Tu Manifiesto - Lo que sos, puesto</title>
+</head>
+<body>
+    <header>
+        <div class="div-logo">
+            <img src="./img/logo.jpg" alt="Logo de Tu Remera - Tu Manifiesto" width="300">
+            <a class="logo" href="./index.html">TU REMERA <span style="font-weight: 400; font-size: 14px; color: #ff4757;">| Tu Manifiesto</span></a>
+        </div>
+        <nav class="header-nav" aria-label="Navegación principal">
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="#personalizar">Tu Manifiesto</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="./pages/contacto.html">Contacto</a></li>
+                <li class="cart-menu">
+                    <a href="./pages/carrito.html" aria-label="Ver carrito de compras" style="text-decoration: none; color: inherit;">
+                        🛒 <span id="contador-carrito">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio">
+            <h1>Lo que sos, puesto.</h1>
+            <p>Tu historia no se explica, se lleva. Fútbol, música, cine, política, celebraciones, sarcasmo: creá tu remera con <strong>Tu Manifiesto</strong> y llevá con orgullo eso que te define.</p>
+        </section>
+
+        <section id="personalizar" class="personalizar-seccion">
+            <h2 class="titulo-productos">Creá Tu Manifiesto</h2>
+            <div class="contenedor-personalizador">
+                
+                <div class="vista-previa">
+                    <div id="remera-virtual" class="remera-blanca">
+                        <div id="estampa-texto">Tu Manifiesto Aquí</div>
+                    </div>
+                </div>
+
+                <div class="controles">
+                    <h3>Opciones de personalización</h3>
+                    <form id="form-personalizar" onsubmit="event.preventDefault();">
+                        <label for="color-select">Color de prenda:</label>
+                        <select id="color-select">
+                            <option value="blanca">Blanco Premium</option>
+                            <option value="gris">Gris Melange</option>
+                            <option value="negra">Negro Absoluto</option>
+                        </select>
+
+                        <label for="texto-remera">Escribí tu frase o estampa:</label>
+                        <input type="text" id="texto-remera" placeholder="Ej: Tu historia no se explica, se lleva" maxlength="40">
+
+                        <label for="talle-select">Elegí tu talle:</label>
+                        <select id="talle-select">
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                        </select>
+
+                        <button type="button" id="btn-agregar-personalizada" class="btn">Agregar Tu Manifiesto al Carrito</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="productos-seccion">
+            <h2 class="titulo-productos">Nuestros Productos Base</h2>
+            <div id="contenedor-productos" class="contenedor-tarjetas">
+                <article class="card">
+                    <img src="./img/remera.jpg.jpeg" alt="Remera blanca estampada" width="300">
+                    <h3>Remeras blancas</h3>
+                    <p>Remera blanca estampada 100% algodón premium.</p>
+                    <p class="precio">$8000</p>
+                    <button class="btn btn-carrito">Agregar al carrito</button>
+                </article>
+
+                <article class="card">
+                    <img src="./img/remeragris.jpg.jpeg" alt="Remera gris estampada" width="300">
+                    <h3>Remeras grises</h3>
+                    <p>Remera gris melange estampada de corte clásico.</p>
+                    <p class="precio">$9500</p>
+                    <button class="btn btn-carrito">Agregar al carrito</button>
+                </article>
+
+                <article class="card">
+                    <img src="./img/remeranegra.jpg.png" alt="Remera negra estampada" width="300">
+                    <h3>Remeras negras</h3>
+                    <p>Remera negra absoluto estampada de alta durabilidad.</p>
+                    <p class="precio">$11000</p>
+                    <button class="btn btn-carrito">Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="resenas" class="resenas-seccion">
+            <h2 class="titulo-productos">Lo que dicen quienes llevan Tu Manifiesto</h2>
+            <div class="contenedor-resenas">
+                <article class="resena-card">
+                    <h3>Lucas M.</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"Excelente calidad de algodón y el estampado quedó impecable. Super recomendados."</p>
+                </article>
+                <article class="resena-card">
+                    <h3>Sofía G.</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"Armé mi remera con una frase de mi banda favorita y llegó rapidísimo."</p>
+                </article>
+                <article class="resena-card">
+                    <h3>Martín R.</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"Muy buena atención y los talles son reales. Volveré a pedir seguro."</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tu Remera | Tu Manifiesto. Lo que sos, puesto. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
